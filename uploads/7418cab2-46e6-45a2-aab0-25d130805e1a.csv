@@ -1,0 +1,5 @@
+name,email,age,flag
+Sachin,sachin@gmail.com,28,true
+John,john.doe@example.com,35,true
+Priya,notanemail,27,false
+Ravi,,29,false
